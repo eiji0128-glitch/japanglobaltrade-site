@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>合同会社ジャパングローバルトレイド | Japanglobaltrade, Inc.</title>
+<meta name="description" content="合同会社ジャパングローバルトレイド（福岡）。貿易業・EC販売・卸業・小売業。取り扱いブランド：FLEXD、NORDKAMM、ayamaya、PAPPI。">
+<meta name="google-site-verification" content="MEWT7RCsYf5No2RfWu9YJTz-5ncz-9SfJ85Ukiex4oc">
+<link rel="icon" href="img/logo.jpg">
+<style>
+  :root { --ink:#222; --sub:#666; --line:#e3e3e3; --accent:#1f3a5f; --bg2:#f6f6f4; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; scroll-padding-top:90px; }
+  body { margin:0; color:var(--ink); background:#fff; font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",Meiryo,sans-serif; line-height:1.8; }
+  img { max-width:100%; height:auto; display:block; }
+  a { color:var(--accent); }
+  header { position:sticky; top:0; z-index:10; background:rgba(255,255,255,.96); border-bottom:1px solid var(--line); }
+  .bar { max-width:1100px; margin:0 auto; padding:10px 20px; display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
+  .brand { display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--ink); margin-right:auto; }
+  .brand img { width:34px; }
+  .brand span { font-weight:700; line-height:1.3; font-size:14px; }
+  .brand small { display:block; font-weight:400; color:var(--sub); font-size:12px; }
+  nav a { text-decoration:none; color:var(--ink); font-size:13px; margin-left:16px; white-space:nowrap; }
+  nav a:hover { color:var(--accent); }
+  .hero { position:relative; min-height:72vh; display:flex; align-items:center; justify-content:center; text-align:center; color:#fff;
+          background:url(img/hero.jpg) center/cover no-repeat; }
+  .hero::before { content:""; position:absolute; inset:0; background:rgba(0,0,0,.35); }
+  .hero div { position:relative; padding:40px 20px; max-width:820px; }
+  .hero h1 { font-size:clamp(26px,4.4vw,44px); margin:0 0 6px; line-height:1.4; }
+  .hero .en { font-size:clamp(15px,2vw,20px); opacity:.9; margin:0 0 24px; }
+  .hero p { margin:0; }
+  section { padding:80px 20px; }
+  .wrap { max-width:1000px; margin:0 auto; }
+  h2 { text-align:center; font-size:28px; margin:0 0 6px; }
+  h2 + .en-title { text-align:center; color:var(--sub); letter-spacing:.15em; font-size:13px; margin:0 0 48px; }
+  .alt { background:var(--bg2); }
+  .areas { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:24px; }
+  .area { background:#fff; border:1px solid var(--line); padding:24px; }
+  .area h3 { margin:0 0 12px; font-size:18px; }
+  .area h3 small { display:block; color:var(--sub); font-weight:400; font-size:13px; }
+  .area p { margin:0 0 10px; font-size:14px; }
+  .en-text { color:var(--sub); font-size:13px !important; }
+  .message { display:grid; grid-template-columns:280px 1fr; gap:40px; align-items:start; }
+  .message img { border-radius:4px; }
+  .sign { text-align:right; margin-top:24px; }
+  .sign b { font-size:20px; }
+  .brands { display:grid; gap:56px; }
+  .brandblock { text-align:center; }
+  .brandblock .logo { margin:0 auto 20px; max-height:120px; width:auto; }
+  .brandblock .photo { margin:0 auto; max-width:900px; width:100%; }
+  .brandblock .tall { max-width:420px; }
+  .media { color:#fff; background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),url(img/bg-media.jpg) center/cover; }
+  .media h2 + .en-title { color:#ddd; }
+  .news { max-width:760px; margin:0 auto; display:grid; gap:20px; }
+  .news div { border-left:3px solid #fff; padding:4px 0 4px 18px; }
+  .news span { font-size:13px; opacity:.85; }
+  .closer { min-height:280px; display:flex; align-items:center; justify-content:center; color:#fff; font-size:clamp(24px,4vw,40px); letter-spacing:.1em;
+            background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.35)),url(img/bg-closer.jpg) center/cover; }
+  .projects { display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:start; }
+  .projects h3 { margin:0 0 8px; font-size:17px; }
+  .projects p { margin:0 0 18px; font-size:14px; }
+  .contact { max-width:720px; margin:0 auto; }
+  .contact dl { display:grid; grid-template-columns:200px 1fr; gap:10px 20px; margin:0 0 32px; }
+  .contact dt { font-weight:700; }
+  .contact dd { margin:0; }
+  .btn { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; padding:14px 32px; border-radius:4px; }
+  footer { text-align:center; padding:30px 20px; font-size:12px; color:var(--sub); border-top:1px solid var(--line); }
+  footer a { display:inline-block; margin-bottom:10px; }
+  @media (max-width:760px) {
+    nav { width:100%; overflow-x:auto; }
+    nav a { margin:0 14px 0 0; }
+    .message, .projects { grid-template-columns:1fr; }
+    .message img { max-width:240px; margin:0 auto; }
+    .contact dl { grid-template-columns:1fr; gap:2px; }
+    .contact dd { margin-bottom:12px; }
+    section { padding:56px 18px; }
+  }
+</style>
+</head>
+<body id="top">
+
+<header>
+  <div class="bar">
+    <a class="brand" href="#top"><img src="img/logo.jpg" alt="会社ロゴ"><span>Japanglobaltrade, Inc.<small>合同会社ジャパングローバルトレイド</small></span></a>
+    <nav>
+      <a href="#top">ホーム Home</a>
+      <a href="#business">業務内容 Business</a>
+      <a href="#message">代表挨拶 Message</a>
+      <a href="#products">取り扱いブランド Products</a>
+      <a href="#projects">プロジェクト Projects</a>
+      <a href="#contact">お問い合わせ Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div>
+    <h1>人とものをつなげる、<br>新しい商業サービス。</h1>
+    <p class="en">A new service to conect people with products</p>
+    <p>世界中のお客様のニーズを知り価値を提供することで、お客様の発展と夢溢れる未来作りに貢献します。</p>
+    <p class="en" style="margin-top:8px">We contribute to customers' developing and making a great future by knowing customers' all over the wold demand and providing value to customers.</p>
+  </div>
+</div>
+
+<section id="business" class="alt">
+  <div class="wrap">
+    <h2>業務内容</h2>
+    <p class="en-title">PRACTICE AREAS</p>
+    <div class="areas">
+      <div class="area">
+        <h3>貿易業<small>trade business</small></h3>
+        <p>アメリカ、イギリス、中国、香港を始めとする世界中の企業様との取引を通じて、革新的な商品を世の中に広め、価値創造を追求していきます。</p>
+        <p class="en-text">We pursue creating a new value through dealing with companies all over the world.</p>
+      </div>
+      <div class="area">
+        <h3>EC販売<small>EC sales</small></h3>
+        <p>昨今、オンライン販売がますます重要になってきています。オンライン上での集客から商品立ち上げまでを効果的に実施し、お客様の期待を超える商品をお届けします。</p>
+        <p class="en-text">Online sales are becoming increasingly important these days. We strive to deliver products that exceed customer expectations by effectively attracting customers and launching products online.</p>
+      </div>
+      <div class="area">
+        <h3>卸業<small>wholesale business</small></h3>
+        <p>優れた商品をリーズナブルな価格て地元企業様に卸し、地域経済の発展に貢献していきます。</p>
+        <p class="en-text">We distribute excellent products to local firms and contribute the growth of regional economy.</p>
+      </div>
+      <div class="area">
+        <h3>小売業<small>retail business</small></h3>
+        <p>良い商品を実際に手に取って知ってもらうための店舗を計画中です。お客様の潜在ニーズを引き出し、ご要望に応えてまいります。</p>
+        <p class="en-text">We are planing to build a store in order for customers to pick up and take a look. We are aware of potential demand and respond it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="message">
+  <div class="wrap">
+    <h2>代表挨拶</h2>
+    <p class="en-title">MESSAGE FROM THE PRESIDENT</p>
+    <div class="message">
+      <img src="img/president.jpg" alt="代表 河野永治">
+      <div>
+        <p>私は東北大学工学部を卒業後、日本のロボットメーカーであるFANUCで6年間、産業用ロボットの開発に携わりました。FANUCのロボットは国内外の取引先から品質と信頼性の高さを評価されて、多くのお客様から喜ばれました。この原体験を元に、本当に優れた商品を人々に提供し、人々の生活を豊かにしたいと思いました。また、FANUCを退職し、輸入ビジネスで起業するまでの3年間は大学受験塾で生徒を指導していました。子供達には自分で考えて、問題解決することの重要さを伝え、のべ300人以上の生徒を指導しました。彼らの未来を豊かにするのは我々大人の役目です。より良い未来を子どもたちに引き渡せるように世界に貢献していきます。</p>
+        <p class="en-text">After graduating from Tohoku University, I worked at FANUC, a Japanese robot manufacturer, for six years developing industrial robots. FANUC's robots were appreciated by customers in Japan and overseas for their high quality and reliability. Based on this experience, I wanted to provide people with truly excellent products and enrich their lives. Also, I taught students at a cram school for university entrance exams for 3 years before I retired from FANUC and started up an import business. I taught more than 300 students the importance of thinking for themselves and solving problems. It is our duty as adults to enrich their future. We will contribute to the world so that we can pass on a better future to our children.</p>
+        <p class="sign">CEO<br><b>河野永治</b><br>Eiji Kouno</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="products" class="alt">
+  <div class="wrap">
+    <h2>取り扱いブランド</h2>
+    <p class="en-title">PRODUCTS</p>
+    <div class="brands">
+      <div class="brandblock">
+        <img class="logo" src="img/flexd-logo.jpg" alt="FLEXD-X">
+        <img class="photo" src="img/flexd.jpg" alt="FLEXD-SMART FLEXD-TAB" loading="lazy">
+      </div>
+      <div class="brandblock">
+        <img class="logo" src="img/nordkamm-logo.jpg" alt="NORDKAMM">
+        <img class="photo" src="img/nordkamm.jpg" alt="NORDKAMM バックパック" loading="lazy">
+      </div>
+      <div class="brandblock">
+        <img class="logo" src="img/ayamaya-logo.jpg" alt="AYAMAYA ayamaya">
+        <img class="photo" src="img/ayamaya.jpg" alt="ayamayaポップアップテント" loading="lazy">
+      </div>
+      <div class="brandblock">
+        <img class="photo tall" src="img/pappi.jpg" alt="オートディスペンサー PAPPI" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="media">
+  <div class="wrap">
+    <div class="news">
+      <div><span>2022年12月23日</span><br>"おるやま登山ブログでANTARESS 50L +10Lの商品を紹介されました"</div>
+      <div><span>2021年7月9日</span><br>"めざましテレビ"で ポップアップテント1位として紹介されました！</div>
+      <div><span>2021年9月28日</span><br>"イチオシ"で初心者さんにおすすめしたいポップアップテントとして紹介されました！</div>
+    </div>
+  </div>
+</section>
+
+<div class="closer">Take a Closer Look</div>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>最近のプロジェクト</h2>
+    <p class="en-title">PROJECTS</p>
+    <div class="projects">
+      <img src="img/projects.jpg" alt="香港・フランスでの商談" loading="lazy">
+      <div>
+        <h3>2019年2月</h3>
+        <p>香港の取引先を2件訪問し、商談を行ってきました。彼らに日本市場を説明し、今後の協力体制を築きました。</p>
+        <p class="en-text">February 2019 — I visited two business partners in Hong Kong and had business talks with them. I explained the Japanese market to them and built a cooperative relationship in the future.</p>
+        <h3>2019年3月</h3>
+        <p>フランスのメーカーを訪問し、日本での販売戦略をプレゼンしました。メーカーから日本市場を任せてもらい、独占販売権を取りました。</p>
+        <p class="en-text">March 2019 — We visited a French manufacturer and announced our sales strategy in Japan. We got an exclusive sales right from the manufacturer after they assigned us the Japanese market.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="alt">
+  <div class="contact">
+    <h2>お問い合わせ</h2>
+    <p class="en-title">CONTACT</p>
+    <dl>
+      <dt>事務所所在地 address</dt>
+      <dd>〒812-0038 福岡県福岡市博多区祇園町8-13 第一プリンスビル1F<br><span class="en-text">8-13 Gion Town, Hakata Ward, Fukuoka City, Fukuoka Prefecture, 812-0038, Japan, 1F Daiichi Prince Building</span></dd>
+      <dt>メールアドレス mail address</dt>
+      <dd><a href="mailto:info@japanglobaltrade.com">info@japanglobaltrade.com</a></dd>
+      <dt>電話番号 phone number</dt>
+      <dd><a href="tel:+81926000190">092-600-0190</a>（+81 92-600-0190）</dd>
+    </dl>
+    <p style="text-align:center">お問い合わせはメールでお気軽にどうぞ。<br><span class="en-text">Please feel free to contact us by email.</span></p>
+    <p style="text-align:center"><a class="btn" href="mailto:info@japanglobaltrade.com?subject=%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">メールで問い合わせる / Contact us</a></p>
+  </div>
+</section>
+
+<footer>
+  <a href="#top">トップに戻る return to the top page</a><br>
+  © Japanglobaltrade, Inc. All rights reserved.
+</footer>
+
+</body>
+</html>
